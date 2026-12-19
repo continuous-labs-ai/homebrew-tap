@@ -5,20 +5,20 @@
 class Continuous < Formula
   desc "Build and run API, Web and MCP Boxes with the Continuous API."
   homepage "https://github.com/continuous-labs-ai/continuous-cli"
-  version "0.13.0"
+  version "0.13.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/continuous-labs-ai/continuous-cli/releases/download/v0.13.0/continuous_Darwin_x86_64.tar.gz"
-      sha256 "de447c05f11e981a2dcb130dbeab68f0b377d021725c8009b52e16f8409b5d3b"
+      url "https://github.com/continuous-labs-ai/continuous-cli/releases/download/v0.13.1/continuous_Darwin_x86_64.tar.gz"
+      sha256 "79d9e739c6c875bb457fde04d59311c70201ff9e15cff9972da56332ab17c021"
 
       define_method(:install) do
         bin.install "continuous"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/continuous-labs-ai/continuous-cli/releases/download/v0.13.0/continuous_Darwin_arm64.tar.gz"
-      sha256 "735e2d2e0e85fca92969a188994b4716e2d2781f46ee5255414196b6432b68a0"
+      url "https://github.com/continuous-labs-ai/continuous-cli/releases/download/v0.13.1/continuous_Darwin_arm64.tar.gz"
+      sha256 "b32f3ab2356f8c2f105f5826961eb7aec22920aab3d39c5e58d50dc7dfde8553"
 
       define_method(:install) do
         bin.install "continuous"
@@ -28,15 +28,15 @@ class Continuous < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/continuous-labs-ai/continuous-cli/releases/download/v0.13.0/continuous_Linux_x86_64.tar.gz"
-      sha256 "ef286a31f9b614a726a08bca11d172ff6e46ae70adc5969b7e7db24a9ae43987"
+      url "https://github.com/continuous-labs-ai/continuous-cli/releases/download/v0.13.1/continuous_Linux_x86_64.tar.gz"
+      sha256 "ad6b9f07d4d9a9cd556faf28ce93e9bc23b78b07b5caeb104e3b0b2139d71b67"
       define_method(:install) do
         bin.install "continuous"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/continuous-labs-ai/continuous-cli/releases/download/v0.13.0/continuous_Linux_arm64.tar.gz"
-      sha256 "7d935eb8de4528d7904d299838854e2237b11be60c31b3cd02f736e1721d10de"
+      url "https://github.com/continuous-labs-ai/continuous-cli/releases/download/v0.13.1/continuous_Linux_arm64.tar.gz"
+      sha256 "00d4f711360b3fed972e5315282d4c7040c39a7f57d8bd2de0aca57f2872dc51"
       define_method(:install) do
         bin.install "continuous"
       end
